@@ -1,0 +1,7 @@
+# 關閉官方語言提供者，改由此外掛提供相同的 ctx.locale 服務。
+- id: locale
+  disabled: true
+
+- insert:
+    - id: locale-zh-tw
+      name: dsh-client-locale-zh-tw
