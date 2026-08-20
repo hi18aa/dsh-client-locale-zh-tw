@@ -4,10 +4,10 @@
 
 ## 安裝
 
-直接從 GitHub 安裝：
+建議安裝已驗證的固定版本，避免日後 `main` 更新後與舊版 DSH 不相容：
 
 ```powershell
-dsh plugin --profile web add github:hi18aa/dsh-client-locale-zh-tw
+dsh plugin --profile web add github:hi18aa/dsh-client-locale-zh-tw#v0.1.0
 dsh web
 ```
 
@@ -19,6 +19,10 @@ dsh web
 ```
 
 安裝、移除或更新 Bundle 後必須重新啟動 Web Profile。
+
+## 相容版本
+
+外掛版本與已實測 DSH 版本記錄在 [COMPATIBILITY.md](COMPATIBILITY.md)。既有 Git 標籤不會移動；新版 DSH 若需要調整外掛，會發布新的外掛版本，舊版使用者仍可安裝原本的標籤。
 
 ## 移除
 
